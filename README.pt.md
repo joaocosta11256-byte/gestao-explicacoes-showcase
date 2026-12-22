@@ -16,6 +16,8 @@ Ela não tem conhecimentos técnicos e trabalha só num PC. Isso definiu toda a 
 
 ## O que faz
 
+> **Sobre o idioma:** a app real está em português. Nas imagens aparece em inglês porque a traduzi só para esta demonstração.
+
 ### Marcar aulas que se repetem
 
 Carrega-se num espaço vazio, escolhe-se o grupo e os alunos entram sozinhos. Uma aula pode repetir-se todas as semanas. A imagem no topo mostra o resultado.
@@ -131,4 +133,4 @@ Não tenho nenhum servidor próprio para manter. O browser fala com o Supabase, 
 
 ## Direitos
 
-© 2026 [joaocosta11256-byte](https://github.com/joaocosta11256-byte). Todos os direitos reservados. Podes ler e partilhar o link. Pergunta-me antes de reutilizar textos, imagens ou vídeos.
+© 2026 [João Costa](https://github.com/joaocosta11256-byte). Todos os direitos reservados. Podes ler e partilhar o link. Pergunta-me antes de reutilizar textos, imagens ou vídeos.

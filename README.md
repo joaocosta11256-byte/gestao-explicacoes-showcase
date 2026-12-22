@@ -16,7 +16,7 @@ She has no technical background and works only on a PC. That shaped the whole ap
 
 ## What it does
 
-The interface is in Portuguese, the language of the person who uses it.
+> **About the language:** the real app is in Portuguese, the language of the person who uses it. I translated it into English only for this demo.
 
 ### Schedule classes that repeat
 
@@ -133,4 +133,4 @@ There is no server of my own to maintain. The browser talks to Supabase, and the
 
 ## Rights
 
-© 2026 [joaocosta11256-byte](https://github.com/joaocosta11256-byte). All rights reserved. You are welcome to read this and share the link. Please ask before reusing the text, images or videos.
+© 2026 [João Costa](https://github.com/joaocosta11256-byte). All rights reserved. You are welcome to read this and share the link. Please ask before reusing the text, images or videos.
