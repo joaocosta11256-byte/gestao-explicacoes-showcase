@@ -22,11 +22,25 @@ Ela não tem conhecimentos técnicos e trabalha só num PC. Isso definiu toda a 
 
 Carrega-se num espaço vazio, escolhe-se o grupo e os alunos entram sozinhos. Uma aula pode repetir-se todas as semanas. A imagem no topo mostra o resultado.
 
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/50d648fd-44c4-4dae-9cec-06b6b39db4f2
+
+</details>
+
 ### Registar faltas e convidados
 
 Todos começam como presentes, e ela tira o visto a quem faltou. Um aluno de outro grupo pode vir a uma só aula e paga o seu próprio preço por hora. Os alunos procuram-se pelo nome, numa lista organizada por grupo.
 
 ![Uma aula com uma falta e um aluno convidado](imagens/faltas-e-convidados.png)
+
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/dee5c3d5-0865-4359-81f2-3b3fdf17c633
+
+</details>
 
 ### Mudar uma semana ou todas as seguintes
 
@@ -34,11 +48,25 @@ Quando uma aula que se repete muda de dia ou de hora, a app pergunta se é só n
 
 ![A app pergunta se a mudança é só para esta semana ou também para as próximas](imagens/esta-e-proximas.png)
 
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/fcb7e393-1542-4374-adac-38208f666f1c
+
+</details>
+
 ### Confirmar que a aula aconteceu
 
 Uma aula só conta para o que os alunos devem depois de ser marcada como dada. As aulas passadas que ainda estão à espera aparecem num aviso no topo de todas as páginas.
 
 ![Ver quem veio antes de marcar a aula como dada](imagens/aulas-por-confirmar.png)
+
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/74c33a32-c0cb-4ae7-a67a-5fece3bec621
+
+</details>
 
 ### Registar um pagamento
 
@@ -46,17 +74,38 @@ Um pagamento cobre aulas inteiras, escolhidas entre as que estão por pagar. O t
 
 ![Escolher as aulas que um pagamento cobre](imagens/registar-pagamento.png)
 
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/bfd96c90-4e53-4161-b861-725e27de711a
+
+</details>
+
 ### Ver a conta de cada aluno
 
 A ficha do aluno mostra quanto deve, as aulas por pagar em cada mês e os pagamentos recebidos.
 
 ![Ficha do aluno com o valor em dívida e os pagamentos recebidos](imagens/ficha-do-aluno.png)
 
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/f2c2b244-bf47-42ff-81dd-93189833885e
+
+</details>
+
 ### Ver quem deve o quê
 
 A página de finanças mostra o total a receber, o que entrou este mês, quem deve e os últimos pagamentos.
 
 ![Página de finanças com os totais e a lista de quem deve](imagens/financas.png)
+
+<details>
+<summary>Ver o vídeo</summary>
+
+https://github.com/user-attachments/assets/f32c2602-f36b-4bea-8e54-4c5c2cb61864
+
+</details>
 
 ## Como se liga tudo
 

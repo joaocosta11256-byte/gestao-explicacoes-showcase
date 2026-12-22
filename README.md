@@ -22,11 +22,25 @@ She has no technical background and works only on a PC. That shaped the whole ap
 
 Click an empty slot, pick the group, and its students are added. A class can repeat every week. The image at the top shows the result.
 
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/50d648fd-44c4-4dae-9cec-06b6b39db4f2
+
+</details>
+
 ### Record absences and guest students
 
 Everyone starts as present, and she unticks whoever missed the class. A student from another group can join for one class and pays their own hourly rate. Students are found by name, in a list organised by group.
 
 ![A class with one absence and one guest student](imagens/faltas-e-convidados.png)
+
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/dee5c3d5-0865-4359-81f2-3b3fdf17c633
+
+</details>
 
 ### Change one week or all the following ones
 
@@ -34,11 +48,25 @@ When a repeating class moves, the app asks whether the change is for this week o
 
 ![The app asks whether to change only this week or the following weeks too](imagens/esta-e-proximas.png)
 
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/fcb7e393-1542-4374-adac-38208f666f1c
+
+</details>
+
 ### Confirm that a class happened
 
 A class only counts towards what students owe after it is marked as taught. Past classes that are still waiting are flagged at the top of every page.
 
 ![Checking who came before marking a class as taught](imagens/aulas-por-confirmar.png)
+
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/74c33a32-c0cb-4ae7-a67a-5fece3bec621
+
+</details>
 
 ### Record a payment
 
@@ -46,17 +74,38 @@ A payment covers whole classes, chosen from the unpaid ones. The total follows t
 
 ![Choosing which classes a payment covers](imagens/registar-pagamento.png)
 
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/bfd96c90-4e53-4161-b861-725e27de711a
+
+</details>
+
 ### See each student's account
 
 The student page shows the amount owed, the unpaid classes by month and the payments received.
 
 ![Student page with the amount owed and the payments received](imagens/ficha-do-aluno.png)
 
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/f2c2b244-bf47-42ff-81dd-93189833885e
+
+</details>
+
 ### See who owes what
 
 The finances page shows the total to receive, what came in this month, who owes money and the latest payments.
 
 ![Finances page with totals and the list of students who owe money](imagens/financas.png)
+
+<details>
+<summary>Watch the video</summary>
+
+https://github.com/user-attachments/assets/f32c2602-f36b-4bea-8e54-4c5c2cb61864
+
+</details>
 
 ## How it fits together
 
