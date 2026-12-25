@@ -182,4 +182,4 @@ Não tenho nenhum servidor próprio para manter. O browser fala com o Supabase, 
 
 ## Direitos
 
-© 2026 [João Costa](https://github.com/joaocosta11256-byte). Todos os direitos reservados. Podes ler e partilhar o link. Pergunta-me antes de reutilizar textos, imagens ou vídeos.
+© 2026 [João Costa](https://github.com/joaosousacosta). Todos os direitos reservados. Podes ler e partilhar o link. Pergunta-me antes de reutilizar textos, imagens ou vídeos.

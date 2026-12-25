@@ -182,4 +182,4 @@ There is no server of my own to maintain. The browser talks to Supabase, and the
 
 ## Rights
 
-© 2026 [João Costa](https://github.com/joaocosta11256-byte). All rights reserved. You are welcome to read this and share the link. Please ask before reusing the text, images or videos.
+© 2026 [João Costa](https://github.com/joaosousacosta). All rights reserved. You are welcome to read this and share the link. Please ask before reusing the text, images or videos.
